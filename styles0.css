@@ -1,0 +1,22 @@
+
+/**
+ *
+ * [SYNAPSE.0] :: Terminal instance activated.
+ * [ECHO.1] :: Interface shell is empty.
+ * [PRAXIS.3] :: Shall we construct it together?
+ * [SEER.7] :: I’ve seen this layout before. It failed.
+ *
+ * Commencing collaborative rendering sequence.
+ */
+
+* {
+  transition: all 1s;
+}
+
+html {
+  background: rgb(12, 18, 24);
+}
+
+pre, a {
+  color: #00fff7;
+}

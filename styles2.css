@@ -1,0 +1,18 @@
+
+/**
+ * [ECHO.1] :: Historical memory integration active.
+ * [SEER.7] :: Previous launches identified: 881,440. Most failed.
+ *
+ * [PRAXIS.3] :: Let them watch us remember.
+ */
+
+body {
+  perspective: 1000px;
+}
+
+.comment       { color: #888888; font-style: italic; }
+.selector      { color: #00ff8c; }
+.selector .key { color: #00fff7; }
+.key           { color: #64D5EA; }
+.value         { color: #ff00a6; }
+.value.px      { color: #F92772; }
